@@ -6,11 +6,11 @@ The average length of completed readings for the selected range. The start date 
 
 ## Average rating
 
-The mean rating of all completed readings which are rated within the selected range.
+The mean rating of all completed readings which are rated within the selected date range.
 
 ## Book
 
-An entry in a profile’s library representing a book that the user owns or has read. Contains a title, author, and reading history.
+An entry in a profile’s library representing a book that the user owns or has read. Contains a title, author, and reading history. Note that a **book** is not the same as a **reading**.
 
 ## End date
 
@@ -42,7 +42,7 @@ The collection of books that are in a profile. The library appears in the first 
 
 ## Notes
 
-Optional text that you can include to an individual reading. Separate reading of the same book can have different notes.
+Optional text that you can include with an individual reading. Separate readings of the same book will have different notes.
 
 ## Profile
 
@@ -54,11 +54,11 @@ Optional score from one to five stars assigned to a reading. Ratings belong to i
 
 ## Reading
 
-A reading record with a start date, end date, rating, and notes. If a reading has an end date, it is counted as a **completed reading** and will contribute to reading trends.
+A reading record with a start date, end date, rating, and notes. If a reading has an end date, it is counted as a **completed reading** and will contribute to reading trends. Note that a **reading** is not the same as a **book**.
 
 ## Reading history
 
-The collection of reading records associated with a book. It preserves the dates, ratings, and notes for each reading, including rereadings.
+The collection of readings associated with a book. It preserves the dates, ratings, and notes for each reading, including rereadings.
 
 ## Reading trends
 
